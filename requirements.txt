@@ -1,5 +1,5 @@
 cbcrypto==0.6.1
-pip install git+https://github.com/abhiadi23/cbgram.git
+cbgram @ git+https://github.com/abhiadi23/cbgram.git@main
 motor
 dnspython
 hachoir
