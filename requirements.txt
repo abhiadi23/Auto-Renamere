@@ -1,4 +1,4 @@
-cbcrypto @ git+https://github.com/abhiadi23/cbcrypto@dev
+cbcrypto @ git+https://github.com/abhiadi23/cbcrypto@Dev
 cbgram @ git+https://github.com/abhiadi23/cbgram@dev
 motor
 dnspython
