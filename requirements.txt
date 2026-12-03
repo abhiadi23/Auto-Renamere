@@ -1,5 +1,5 @@
-cbcrypto @ git+https://github.com/abhiadi23/cbcrypto@d00158b
-cbgram @ git+https://github.com/abhiadi23/cbgram.git@a29c67f
+cbcrypto @ git+https://github.com/abhiadi23/cbcrypto@dev
+cbgram @ git+https://github.com/abhiadi23/cbgram@dev
 motor
 dnspython
 hachoir
