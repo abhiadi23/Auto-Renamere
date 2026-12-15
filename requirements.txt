@@ -1,6 +1,6 @@
 # cbgram (your dev branch) and its Rust core
-cbcrypto @ git+https://github.com/abhiadi23/cbcrypto@Dev
-cbgram @ git+https://github.com/abhiadi23/cbgram.git@dev
+cbcrypto @ git+https://github.com/abhiadi23/cbcrypto@ca07249
+cbgram @ git+https://github.com/abhiadi23/cbgram.git@eccd9b0
 motor
 dnspython
 hachoir
